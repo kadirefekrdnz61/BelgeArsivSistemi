@@ -1,0 +1,708 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\karad\\source\\repos\\Proje\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\belge\\sil.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\belge\\sil.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\belge\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\belge\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\controllers\\belgecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:controllers\\belgecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\belge\\detay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\belge\\detay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\kullanici\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\kullanici\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\controllers\\kullanicicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:controllers\\kullanicicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\data\\uygulamadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:data\\uygulamadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\belge\\yukle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\belge\\yukle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\validators\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:validators\\logindtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\dtos\\belgeyukledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:dtos\\belgeyukledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\models\\belge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:models\\belge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\models\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:models\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\dtos\\kullaniciupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:dtos\\kullaniciupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\dtos\\belgeturudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:dtos\\belgeturudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\belgeturu\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\belgeturu\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\controllers\\belgeturucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:controllers\\belgeturucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\models\\belgeturu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:models\\belgeturu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\belgeturu\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\belgeturu\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\belgeturu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\belgeturu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\kullanici\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\kullanici\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\models\\belgeversiyon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:models\\belgeversiyon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\models\\etiket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:models\\etiket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\validators\\kullanicicreatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:validators\\kullanicicreatedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\views\\kullanici\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:views\\kullanici\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\migrations\\20260728081207_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:migrations\\20260728081207_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\proje.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:proje.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\models\\belgeetiket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:models\\belgeetiket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\models\\birim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:models\\birim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\models\\islemgecmisi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:models\\islemgecmisi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|c:\\users\\karad\\source\\repos\\proje\\proje.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B3712142-C215-42F9-8DAA-E12CEEAB04FC}|Proje.csproj|solutionrelative:proje.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Sil.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Belge\\Sil.cshtml",
+              "RelativeDocumentMoniker": "Views\\Belge\\Sil.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Belge\\Sil.cshtml",
+              "RelativeToolTip": "Views\\Belge\\Sil.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-18T15:37:46.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Belge\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Belge\\Index.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Belge\\Index.cshtml",
+              "RelativeToolTip": "Views\\Belge\\Index.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAkwGcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-18T15:32:04.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Detay.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Belge\\Detay.cshtml",
+              "RelativeDocumentMoniker": "Views\\Belge\\Detay.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Belge\\Detay.cshtml",
+              "RelativeToolTip": "Views\\Belge\\Detay.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-18T15:30:37.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KullaniciController.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Controllers\\KullaniciController.cs",
+              "RelativeDocumentMoniker": "Controllers\\KullaniciController.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Controllers\\KullaniciController.cs",
+              "RelativeToolTip": "Controllers\\KullaniciController.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAgwKIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T13:22:33.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Validators\\LoginDtoValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\LoginDtoValidator.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Validators\\LoginDtoValidator.cs",
+              "RelativeToolTip": "Validators\\LoginDtoValidator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:13:01.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAowGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:00:59.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BelgeTuruDto.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\DTOs\\BelgeTuruDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\BelgeTuruDto.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\DTOs\\BelgeTuruDto.cs",
+              "RelativeToolTip": "DTOs\\BelgeTuruDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:22:36.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAowGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T07:59:27.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Startup.cs",
+              "RelativeDocumentMoniker": "Startup.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Startup.cs",
+              "RelativeToolTip": "Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T18:38:21.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BelgeController.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Controllers\\BelgeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BelgeController.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Controllers\\BelgeController.cs",
+              "RelativeToolTip": "Controllers\\BelgeController.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAgwOYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T14:34:34.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UygulamaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Data\\UygulamaDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\UygulamaDbContext.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Data\\UygulamaDbContext.cs",
+              "RelativeToolTip": "Data\\UygulamaDbContext.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAowGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:18:20.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T12:20:16.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Kullanici\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Kullanici\\Index.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Kullanici\\Index.cshtml",
+              "RelativeToolTip": "Views\\Kullanici\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-29T15:04:50.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAowIgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:46:48.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "KullaniciUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\DTOs\\KullaniciUpdateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\KullaniciUpdateDto.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\DTOs\\KullaniciUpdateDto.cs",
+              "RelativeToolTip": "DTOs\\KullaniciUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T21:29:47.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T13:46:29.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Kullanici.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\Kullanici.cs",
+              "RelativeDocumentMoniker": "Models\\Kullanici.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\Kullanici.cs",
+              "RelativeToolTip": "Models\\Kullanici.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:15:55.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BelgeYukleDto.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\DTOs\\BelgeYukleDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\BelgeYukleDto.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\DTOs\\BelgeYukleDto.cs",
+              "RelativeToolTip": "DTOs\\BelgeYukleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T07:34:52.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Yukle.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Belge\\Yukle.cshtml",
+              "RelativeDocumentMoniker": "Views\\Belge\\Yukle.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Belge\\Yukle.cshtml",
+              "RelativeToolTip": "Views\\Belge\\Yukle.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwEQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-18T14:35:36.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Belge.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\Belge.cs",
+              "RelativeDocumentMoniker": "Models\\Belge.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\Belge.cs",
+              "RelativeToolTip": "Models\\Belge.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwB4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:16:35.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\BelgeTuru\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\BelgeTuru\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\BelgeTuru\\Edit.cshtml",
+              "RelativeToolTip": "Views\\BelgeTuru\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T16:14:09.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BelgeTuruController.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Controllers\\BelgeTuruController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BelgeTuruController.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Controllers\\BelgeTuruController.cs",
+              "RelativeToolTip": "Controllers\\BelgeTuruController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:20:47.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Kullanici\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Kullanici\\Create.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Kullanici\\Create.cshtml",
+              "RelativeToolTip": "Views\\Kullanici\\Create.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAFIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-29T14:59:51.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\BelgeTuru\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\BelgeTuru\\Index.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\BelgeTuru\\Index.cshtml",
+              "RelativeToolTip": "Views\\BelgeTuru\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T16:12:39.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\BelgeTuru\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\BelgeTuru\\Create.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\BelgeTuru\\Create.cshtml",
+              "RelativeToolTip": "Views\\BelgeTuru\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T16:14:35.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BelgeTuru.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\BelgeTuru.cs",
+              "RelativeDocumentMoniker": "Models\\BelgeTuru.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\BelgeTuru.cs",
+              "RelativeToolTip": "Models\\BelgeTuru.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:16:48.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAADgvyUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T13:57:38.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\Rol.cs",
+              "RelativeDocumentMoniker": "Models\\Rol.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\Rol.cs",
+              "RelativeToolTip": "Models\\Rol.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:16:05.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAYwFwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-29T21:40:13.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Etiket.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\Etiket.cs",
+              "RelativeDocumentMoniker": "Models\\Etiket.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\Etiket.cs",
+              "RelativeToolTip": "Models\\Etiket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:17:12.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BelgeVersiyon.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\BelgeVersiyon.cs",
+              "RelativeDocumentMoniker": "Models\\BelgeVersiyon.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\BelgeVersiyon.cs",
+              "RelativeToolTip": "Models\\BelgeVersiyon.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:17:00.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:29:46.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "KullaniciCreateDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Validators\\KullaniciCreateDtoValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\KullaniciCreateDtoValidator.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Validators\\KullaniciCreateDtoValidator.cs",
+              "RelativeToolTip": "Validators\\KullaniciCreateDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T14:35:15.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Kullanici\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Kullanici\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Views\\Kullanici\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Kullanici\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-29T21:21:58.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20260728081207_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Migrations\\20260728081207_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260728081207_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Migrations\\20260728081207_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260728081207_InitialCreate.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAswCMBAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T13:17:30.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "libman.json",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\libman.json",
+              "RelativeDocumentMoniker": "libman.json",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\libman.json",
+              "RelativeToolTip": "libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-27T17:54:11.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BelgeEtiket.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\BelgeEtiket.cs",
+              "RelativeDocumentMoniker": "Models\\BelgeEtiket.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\BelgeEtiket.cs",
+              "RelativeToolTip": "Models\\BelgeEtiket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:17:21.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Proje.csproj",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Proje.csproj",
+              "RelativeDocumentMoniker": "Proje.csproj",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Proje.csproj",
+              "RelativeToolTip": "Proje.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-27T17:25:15.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Birim.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\Birim.cs",
+              "RelativeDocumentMoniker": "Models\\Birim.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\Birim.cs",
+              "RelativeToolTip": "Models\\Birim.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:16:22.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "islemGecmisi.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\islemGecmisi.cs",
+              "RelativeDocumentMoniker": "Models\\islemGecmisi.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\islemGecmisi.cs",
+              "RelativeToolTip": "Models\\islemGecmisi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T21:17:39.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-28T07:20:07.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T18:45:45.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Proje",
+              "DocumentMoniker": "C:\\Users\\karad\\source\\repos\\Proje\\Proje.csproj",
+              "RelativeDocumentMoniker": "Proje.csproj",
+              "ToolTip": "C:\\Users\\karad\\source\\repos\\Proje\\Proje.csproj",
+              "RelativeToolTip": "Proje.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-27T17:24:52.112Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

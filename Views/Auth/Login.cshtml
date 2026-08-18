@@ -1,0 +1,53 @@
+﻿@model Proje.DTOs.LoginDto
+
+@{
+    Layout = null; // Üst menü ve yan menü olmasın, tam giriş sayfası olsun
+}
+
+
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giriş Yap</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body class="bg-light vh-100 d-flex align-items-center justify-content-center">
+
+    <!-- 📦 İŞTE KARTIMIZ (CARD) -->
+    <div class="card shadow-sm style="max-width: 400px; width: 100%;">
+        <div class="card-body p-4">
+            
+            <h4 class="card-title text-center mb-4">Giriş Yap</h4>
+
+            <form asp-action="Login" method="post">
+                
+                <!-- Genel Hata Mesajı (Yanlış şifre girilince çıkacak) -->
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <!-- 1. E-POSTA ALANI -->
+                <div class="mb-3">
+                    <label class="form-label">E-Posta Adresi</label>
+                    <input asp-for="Eposta" class="form-control" placeholder="Örn: ornek@email.com" />
+                    <span asp-validation-for="Eposta" class="text-danger"></span>
+                </div>
+
+                <!-- 2. ŞİFRE ALANI -->
+                <div class="mb-3">
+                    <label class="form-label">Şifre</label>
+                    <input asp-for="Parola" type="password" class="form-control" placeholder="••••••••" />
+                    <span asp-validation-for="Parola" class="text-danger"></span>
+                </div>
+
+                <!-- 3. GİRİŞ BUTONU -->
+                <button type="submit" class="btn btn-primary w-100">Giriş Yap</button>
+
+            </form>
+
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+﻿@model Proje.DTOs.BelgeYukleDto
+
+@{
+    ViewData["Title"] = "Yeni Belge Yükle";
+}
+
+<div class="container mt-4">
+    <h2>Yeni Belge Yükle</h2>
+    <hr />
+
+    <form asp-controller="Belge" asp-action="Yukle" method="post" enctype="multipart/form-data">
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Belge Başlığı</label>
+                <input asp-for="Baslik" class="form-control" />
+                <span asp-validation-for="Baslik" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Evrak Kayıt / Takip No</label>
+                <input asp-for="KayitNumarasi" class="form-control" />
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Gönderici</label>
+                <input asp-for="Gonderici" class="form-control" />
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Alıcı Birim</label>
+                <input asp-for="AliciBirim" class="form-control" />
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Belge Türü</label>
+                <select asp-for="BelgeTuruId" class="form-select" asp-items="ViewBag.BelgeTurleri">
+                    <option value="">-- Seçiniz --</option>
+                </select>
+                <span asp-validation-for="BelgeTuruId" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Birim</label>
+                <select asp-for="BirimId" class="form-select" asp-items="ViewBag.Birimler">
+                    <option value="">-- Seçiniz --</option>
+                </select>
+                <span asp-validation-for="BirimId" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Açıklama</label>
+            <textarea asp-for="Aciklama" class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Dosya Seçin</label>
+            <input asp-for="Dosya" type="file" class="form-control" />
+            <span asp-validation-for="Dosya" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Yükle</button>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">İptal</a>
+    </form>
+</div>

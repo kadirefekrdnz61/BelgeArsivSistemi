@@ -1,0 +1,44 @@
+﻿@model IEnumerable<Proje.Models.BelgeTuru>
+
+@{
+    ViewData["Title"] = "Belge Türleri";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Belge Türleri (Kategoriler)</h2>
+    <a asp-action="Create" class="btn btn-primary">+ Yeni Tür Ekle</a>
+</div>
+
+@* İşlem başarılı olduğunda yeşil uyarı kutusu gösterir *@
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["SuccessMessage"]
+    </div>
+}
+
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Belge Türü Adı</th>
+            <th>Açıklama</th>
+            <th style="width: 180px;">İşlemler</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td><strong>@item.Ad</strong></td>
+                <td>@item.Aciklama</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Düzenle</a>
+
+                    <form asp-action="Delete" asp-route-id="@item.Id" method="post" class="d-inline" onsubmit="return confirm('Bu türü silmek istediğinize emin misiniz?');">
+                        <button type="submit" class="btn btn-sm btn-danger">Sil</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

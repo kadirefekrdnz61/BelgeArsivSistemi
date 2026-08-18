@@ -1,0 +1,26 @@
+﻿@model Proje.DTOs.BelgeTuruDto
+
+@{
+    ViewData["Title"] = "Yeni Belge Türü";
+}
+
+<h2 class="mb-3">Yeni Belge Türü Ekle</h2>
+
+<div class="card p-4 col-md-6">
+    <form asp-action="Create" method="post">
+        <div class="mb-3">
+            <label asp-for="Ad" class="form-label"></label>
+            <input asp-for="Ad" class="form-control" placeholder="Örn: Fatura, Sözleşme" />
+            <span asp-validation-for="Ad" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Aciklama" class="form-label"></label>
+            <textarea asp-for="Aciklama" class="form-control" rows="3" placeholder="Kısa açıklama..."></textarea>
+            <span asp-validation-for="Aciklama" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-success">Kaydet</button>
+        <a asp-action="Index" class="btn btn-secondary">İptal</a>
+    </form>
+</div>

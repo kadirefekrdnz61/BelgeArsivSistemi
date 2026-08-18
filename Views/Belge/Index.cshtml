@@ -1,0 +1,104 @@
+﻿@model IEnumerable<Proje.Models.Belge>
+
+@{
+    ViewData["Title"] = "Belge Arşivi";
+    string aramaMetni = ViewBag.AramaMetni as string ?? "";
+}
+
+<div class="container py-4">
+    <!-- Geri Dön / Ana Sayfa Butonu -->
+    <div class="mb-3">
+        <a href="/Home/Index" class="btn btn-outline-secondary btn-sm">
+            <i class="fas fa-arrow-left me-1"></i> Ana Sayfaya Dön
+        </a>
+    </div>
+
+    <div class="row mb-4 align-items-center">
+        <div class="col-md-6">
+            <h2 class="fw-bold text-primary mb-1">
+                <i class="fas fa-archive me-2"></i>Belge Arşivi
+            </h2>
+            <p class="text-muted mb-0">Sistemde kayıtlı tüm belgeleri listeleyebilir ve arama yapabilirsiniz.</p>
+        </div>
+        <div class="col-md-6 text-md-end mt-3 mt-md-0">
+            <a href="/Belge/Yukle" class="btn btn-primary">
+                <i class="fas fa-plus-circle me-1"></i> Yeni Belge Yükle
+            </a>
+        </div>
+    </div>
+
+    <!-- Arama Formu -->
+    <div class="card shadow-sm border-0 mb-4">
+        <div class="card-body">
+            <form method="get" asp-action="Index" class="row g-3">
+                <div class="col-md-10">
+                    <div class="input-group">
+                        <span class="input-group-text bg-white text-muted"><i class="fas fa-search"></i></span>
+                        <input type="text" name="aramaMetni" value="@aramaMetni" class="form-control" placeholder="Belge başlığı, kayıt numarası veya gönderici ile arayın..." />
+                    </div>
+                </div>
+                <div class="col-md-2 d-grid">
+                    <button type="submit" class="btn btn-dark">Ara</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Belge Listesi Tablosu -->
+    <div class="card shadow-sm border-0">
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th class="ps-3">Kayıt No</th>
+                            <th>Başlık</th>
+                            <th>Gönderici</th>
+                            <th>İlgili Birim</th>
+                            <th>Kayıt Tarihi</th>
+                            <th>Durum</th>
+                            <th class="text-end pe-3">İşlemler</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model != null && Model.Any())
+                        {
+                            foreach (var belge in Model)
+                            {
+                                <tr>
+                                    <td class="ps-3 fw-semibold text-secondary">@belge.KayitNumarasi</td>
+                                    <td>
+                                        <span class="fw-bold text-dark">@belge.Baslik</span>
+                                    </td>
+                                    <td>@(string.IsNullOrEmpty(belge.Gonderici) ? "-" : belge.Gonderici)</td>
+                                    <td>@(belge.Birim?.Ad ?? "-")</td>
+                                    <td class="text-muted small">@belge.KayitTarihi.ToString("dd.MM.yyyy HH:mm")</td>
+                                    <td>
+                                        <span class="badge bg-info text-dark">@belge.IslemDurumu</span>
+                                    </td>
+                                    <td class="text-end pe-3">
+                                        <a href="/Belge/Detay/@belge.Id" class="btn btn-sm btn-outline-primary me-1">
+                                            <i class="fas fa-eye me-1"></i> İncele
+                                        </a>
+                                        <a href="/Belge/Sil/@belge.Id" class="btn btn-sm btn-outline-danger">
+                                            <i class="fas fa-trash-alt me-1"></i> Sil
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="7" class="text-center text-muted py-4">
+                                    <i class="fas fa-folder-open fa-2x mb-2 d-block opacity-50"></i>
+                                    Kayıtlı belge bulunamadı.
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

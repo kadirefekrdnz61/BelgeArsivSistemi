@@ -1,0 +1,47 @@
+﻿@model Proje.Models.Belge
+
+@{
+    ViewData["Title"] = "Belgeyi Sil";
+}
+
+<div class="container py-4">
+    <!-- Geri Dön Butonu -->
+    <div class="mb-3">
+        <a href="/Belge/Index" class="btn btn-outline-secondary btn-sm">
+            <i class="fas fa-arrow-left me-1"></i> Arşife Geri Dön
+        </a>
+    </div>
+
+    <div class="card shadow-sm border-0 border-top border-danger border-4">
+        <div class="card-body p-4">
+            <h3 class="text-danger fw-bold mb-3">
+                <i class="fas fa-exclamation-triangle me-2"></i>Belgeyi Silmek İstediğinize Emin Misiniz?
+            </h3>
+            <p class="text-muted">Bu işlem geri alınamaz. Belgeye ait tüm versiyonlar, fiziksel dosyalar ve işlem geçmişi kalıcı olarak silinecektir.</p>
+
+            <hr />
+
+            <dl class="row mb-4">
+                <dt class="col-sm-3 text-muted">Kayıt Numarası:</dt>
+                <dd class="col-sm-9 fw-semibold">@Model.KayitNumarasi</dd>
+
+                <dt class="col-sm-3 text-muted">Belge Başlığı:</dt>
+                <dd class="col-sm-9 fw-bold">@Model.Baslik</dd>
+
+                <dt class="col-sm-3 text-muted">Açıklama:</dt>
+                <dd class="col-sm-9">@(string.IsNullOrEmpty(Model.Aciklama) ? "-" : Model.Aciklama)</dd>
+
+                <dt class="col-sm-3 text-muted">Kayıt Tarihi:</dt>
+                <dd class="col-sm-9">@Model.KayitTarihi.ToString("dd.MM.yyyy HH:mm")</dd>
+            </dl>
+
+            <form asp-action="Sil" method="post">
+                <input type="hidden" asp-for="Id" />
+                <button type="submit" class="btn btn-danger px-4 me-2">
+                    <i class="fas fa-trash-alt me-1"></i> Evet, Sil
+                </button>
+                <a href="/Belge/Index" class="btn btn-secondary px-4">Vazgeç</a>
+            </form>
+        </div>
+    </div>
+</div>
